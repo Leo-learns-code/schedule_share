@@ -1,0 +1,15 @@
+# General
+.DS_Store
+
+# Python (Backend)
+__pycache__/
+*.pyc
+venv/
+backend/.env
+backend/.pytest_cache/
+
+# Node/React (Frontend)
+node_modules/
+dist/
+frontend/.env
+frontend/.env.local
